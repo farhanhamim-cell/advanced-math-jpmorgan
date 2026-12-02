@@ -67,3 +67,22 @@ plt.close()
 Correlation (r): Measures whether revenue and stock returns move together (between -1 and +1). Even if revenue grows steadily over time, stock returns bounce up and down each year based on market mood, interest rates, and expectations—not just revenue.
 
 Trend line (slope and intercept): Shows the average change in return per extra $1B of revenue on this small table, with the plain takeaway that higher revenue does not guarantee a positive stock return in a given year.
+4.HTML Page:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JPMorgan Revenue vs. Stock Return</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 750px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>JPMorgan Chase: Revenue vs. Stock Return</h1>
+  <p><strong>Question:</strong> How does JPMorgan's annual stock return relate to its annual revenue?</p>
+  <h2>Analyses</h2>
+  <p>We calculate summary averages, correlation, and a simple linear trend line using Python on annual revenue and stock return data.</p>
+  <h2>Conclusion</h2>
+  <p>JPMorgan's revenue grows steadily in many years, while annual stock returns fluctuate sharply—showing that revenue alone doesn't determine yearly stock performance.</p>
+</body>
+</html>
